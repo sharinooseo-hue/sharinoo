@@ -1,0 +1,100 @@
+/**
+ * Settings Page Styles
+ *
+ * @package WC_Multi_Currency
+ */
+
+.wc-mc-settings-container {
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	margin: 20px 0;
+	max-width: 800px;
+}
+
+.wc-mc-settings-container h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #ddd;
+}
+
+.wc-mc-settings-container .form-table {
+	margin-top: 20px;
+}
+
+.wc-mc-settings-container .form-table th {
+	padding: 20px 10px 20px 0;
+	width: 200px;
+	font-weight: 600;
+}
+
+.wc-mc-settings-container .form-table td {
+	padding: 15px 10px;
+}
+
+.wc-mc-settings-container .description {
+	color: #646970;
+	font-style: italic;
+	margin-top: 8px;
+}
+
+.wc-mc-shortcode-info {
+	background: #f0f6fc;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #2271b1;
+	padding: 15px;
+	margin: 15px 0;
+}
+
+.wc-mc-shortcode-info code {
+	background: #fff;
+	padding: 4px 8px;
+	border-radius: 3px;
+	font-size: 14px;
+	color: #2271b1;
+	font-weight: 600;
+}
+
+.wc-mc-shortcode-info p {
+	margin: 10px 0;
+}
+
+.wc-mc-shortcode-info p:first-child {
+	margin-top: 0;
+}
+
+.wc-mc-shortcode-info p:last-child {
+	margin-bottom: 0;
+}
+
+.wc-mc-settings-info {
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	margin: 20px 0;
+	max-width: 800px;
+}
+
+.wc-mc-settings-info h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #ddd;
+}
+
+.wc-mc-settings-info p {
+	margin: 10px 0;
+	line-height: 1.6;
+}
+
+.wc-mc-settings-info a {
+	color: #2271b1;
+	text-decoration: none;
+}
+
+.wc-mc-settings-info a:hover {
+	text-decoration: underline;
+}
+
+

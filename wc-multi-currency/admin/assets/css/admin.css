@@ -1,0 +1,180 @@
+/**
+ * WooCommerce Multi-Currency Admin Styles
+ *
+ * @package WC_Multi_Currency
+ */
+
+/* Multi-Currency Pricing Fields */
+.wc-mc-pricing-fields {
+	margin-top: 20px;
+	padding: 0;
+	background: transparent;
+}
+
+.wc-mc-currency-section {
+	margin-bottom: 25px;
+	padding: 15px;
+	background: #fafafa;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+}
+
+.wc-mc-section-title {
+	margin: 0 0 15px 0 !important;
+	padding: 8px 12px;
+	background: linear-gradient(135deg, #2271b1 0%, #135e96 100%);
+	color: #ffffff;
+	font-size: 13px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	border-radius: 4px;
+}
+
+.wc-mc-currency-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	margin-left: 6px;
+	background: #2271b1;
+	color: #ffffff;
+	font-size: 10px;
+	font-weight: 600;
+	border-radius: 3px;
+	vertical-align: middle;
+}
+
+.wc-mc-currency-group {
+	padding: 15px;
+	border-bottom: 1px solid #e0e0e0;
+	background: #fafafa;
+	transition: background 0.2s ease;
+}
+
+.wc-mc-currency-group:hover {
+	background: #f5f5f5;
+}
+
+.wc-mc-currency-group h4,
+.wc-mc-currency-group h5 {
+	margin: 0 0 12px 0;
+	color: #2271b1;
+	font-size: 13px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+
+/* Variation Pricing Fields */
+.wc-mc-variation-pricing-fields {
+	padding: 0;
+	border-top: 2px solid #e0e0e0;
+	margin-top: 20px;
+	background: transparent;
+}
+
+.wc-mc-variation-pricing-fields .wc-mc-currency-section {
+	margin-bottom: 20px;
+	padding: 15px;
+	background: #fafafa;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+}
+
+.wc-mc-variation-pricing-fields .wc-mc-section-title {
+	margin: 0 0 15px 0 !important;
+	padding: 8px 12px;
+	background: linear-gradient(135deg, #2271b1 0%, #135e96 100%);
+	color: #ffffff;
+	font-size: 13px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	border-radius: 4px;
+}
+
+/* Form Fields */
+.wc-mc-pricing-fields .form-field,
+.wc-mc-variation-pricing-fields .form-field {
+	margin-bottom: 15px;
+	clear: both;
+}
+
+.wc-mc-pricing-fields .form-row,
+.wc-mc-variation-pricing-fields .form-row {
+	display: block;
+	width: 100%;
+	margin-bottom: 15px;
+}
+
+.wc-mc-pricing-fields .form-row-first,
+.wc-mc-variation-pricing-fields .form-row-first {
+	float: left;
+	width: 48%;
+	margin-right: 4%;
+}
+
+.wc-mc-pricing-fields .form-row-last,
+.wc-mc-variation-pricing-fields .form-row-last {
+	float: right;
+	width: 48%;
+	margin-right: 0;
+}
+
+.wc-mc-pricing-fields label,
+.wc-mc-variation-pricing-fields label {
+	font-weight: 500;
+	color: #333;
+	display: block;
+	margin-bottom: 5px;
+}
+
+.wc-mc-pricing-fields input[type="number"],
+.wc-mc-variation-pricing-fields input[type="number"] {
+	width: 100%;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	padding: 8px 12px;
+	transition: all 0.2s ease;
+	font-size: 14px;
+}
+
+.wc-mc-pricing-fields input[type="number"]:focus,
+.wc-mc-variation-pricing-fields input[type="number"]:focus {
+	border-color: #2271b1;
+	outline: none;
+	box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.1);
+}
+
+.wc-mc-pricing-fields input[type="number"]:invalid,
+.wc-mc-variation-pricing-fields input[type="number"]:invalid {
+	border-color: #d63638;
+}
+
+.wc-mc-pricing-fields::after,
+.wc-mc-variation-pricing-fields::after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+/* Validation Styles */
+.wc-mc-field-error {
+	border-color: #d63638 !important;
+	background-color: #fff5f5;
+}
+
+.wc-mc-field-success {
+	border-color: #00a32a !important;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+	.wc-mc-variation-pricing-fields {
+		padding: 15px;
+	}
+	
+	.wc-mc-currency-group {
+		padding: 12px;
+	}
+}
+
